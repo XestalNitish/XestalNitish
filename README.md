@@ -43,7 +43,7 @@
 
 ## `> whoami`
 
-```python
+
 class NitishKumar:
     def __init__(self):
         self.handle = "X-estal Nitish (@XestalNitish)"
@@ -60,7 +60,7 @@ class NitishKumar:
 
     def say_hi(self):
         return "Always down to talk local LLMs, agent loops, or AI internships!"
-```
+
 
 <br/>
 
