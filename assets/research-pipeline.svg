@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="110" viewBox="0 0 900 110" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<style>.f{stroke-dasharray:6 6;animation:d 1s linear infinite}@keyframes d{to{stroke-dashoffset:-12}}</style>
+<rect width="900" height="110" rx="14" fill="#0B1120"/>
+<path class="f" d="M85 55H815" stroke="#38BDF8" stroke-width="2"/>
+<rect x="20" y="32" width="130" height="46" rx="10" fill="#1E1B4B" stroke="#0284C7" stroke-width="2"><animate attributeName="fill" values="#0284C7;#1E1B4B;#1E1B4B" keyTimes="0;0.200;1" dur="5s" begin="0s" repeatCount="indefinite"/></rect>
+<text x="85" y="60" text-anchor="middle" fill="#F8FAFC" font-size="14" font-weight="600">Topic</text>
+<rect x="202" y="32" width="130" height="46" rx="10" fill="#1E1B4B" stroke="#0284C7" stroke-width="2"><animate attributeName="fill" values="#0284C7;#1E1B4B;#1E1B4B" keyTimes="0;0.200;1" dur="5s" begin="1s" repeatCount="indefinite"/></rect>
+<text x="268" y="60" text-anchor="middle" fill="#F8FAFC" font-size="14" font-weight="600">Search</text>
+<rect x="385" y="32" width="130" height="46" rx="10" fill="#1E1B4B" stroke="#0284C7" stroke-width="2"><animate attributeName="fill" values="#0284C7;#1E1B4B;#1E1B4B" keyTimes="0;0.200;1" dur="5s" begin="2s" repeatCount="indefinite"/></rect>
+<text x="450" y="60" text-anchor="middle" fill="#F8FAFC" font-size="14" font-weight="600">Filter</text>
+<rect x="568" y="32" width="130" height="46" rx="10" fill="#1E1B4B" stroke="#0284C7" stroke-width="2"><animate attributeName="fill" values="#0284C7;#1E1B4B;#1E1B4B" keyTimes="0;0.200;1" dur="5s" begin="3s" repeatCount="indefinite"/></rect>
+<text x="632" y="60" text-anchor="middle" fill="#F8FAFC" font-size="14" font-weight="600">Compile</text>
+<rect x="750" y="32" width="130" height="46" rx="10" fill="#1E1B4B" stroke="#0284C7" stroke-width="2"><animate attributeName="fill" values="#0284C7;#1E1B4B;#1E1B4B" keyTimes="0;0.200;1" dur="5s" begin="4s" repeatCount="indefinite"/></rect>
+<text x="815" y="60" text-anchor="middle" fill="#F8FAFC" font-size="14" font-weight="600">Report</text></svg>
