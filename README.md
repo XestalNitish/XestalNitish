@@ -40,22 +40,19 @@
 </p>
 
 <br/>
-  '''
-  class NitishKumar:
-      def __init__(self):
-          self.handle = "X-estal Nitish (@XestalNitish)"
-          self.education = "BCA (2024–2027) @ C.M. Science College, LNMU"
-          self.focus = [
-              "Agentic AI & Multi-Agent Pipelines (LangGraph)",
-              "Hybrid RAG Systems (BM25 + ChromaDB + Flashrank)",
-              "Local Offline LLMs (llama.cpp, Ollama, GGUF)",
-              "FastMCP Tool Servers & Dockerized AI Apps",
-          ]
-          self.currently_building = "Unified Voice Assistant (FastAPI + WebSockets) connecting Coder, RAG & Research agents"
-          self.open_to = ["AI Intern", "Generative AI Intern", "Agentic AI Intern", "LLM / RAG Intern"]
-          self.beyond_code = ["NCC Cadet (26 Bihar Bn, Patna Group)", "Tech & College Content Creator"]
-
-  def say_hi(self):
+ class NitishKumar:
+def __init__(self):
+self.handle = "X-estal Nitish (@XestalNitish)"
+ self.education = "BCA (2024–2027) @ C.M. Science College, LNMU"
+self.focus = [
+"Agentic AI & Multi-Agent Pipelines (LangGraph)",
+ "Hybrid RAG Systems (BM25 + ChromaDB + Flashrank)",
+ "Local Offline LLMs (llama.cpp, Ollama, GGUF)",
+ "FastMCP Tool Servers & Dockerized AI Apps",]
+self.currently_building = "Unified Voice Assistant (FastAPI + WebSockets) connecting Coder, RAG & Research agents"
+self.open_to = ["AI Intern", "Generative AI Intern", "Agentic AI Intern", "LLM / RAG Intern"]
+ self.beyond_code = ["NCC Cadet (26 Bihar Bn, Patna Group)", "Tech & College Content Creator"]
+ def say_hi(self):
           return "Always down to talk local LLMs, agent loops, or AI internships!"
 
   '''
