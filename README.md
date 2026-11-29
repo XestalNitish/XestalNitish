@@ -43,7 +43,7 @@
 
 ## `> whoami`
 
-
+'''
 class NitishKumar:
     def __init__(self):
         self.handle = "X-estal Nitish (@XestalNitish)"
@@ -58,10 +58,10 @@ class NitishKumar:
         self.open_to = ["AI Intern", "Generative AI Intern", "Agentic AI Intern", "LLM / RAG Intern"]
         self.beyond_code = ["NCC Cadet (26 Bihar Bn, Patna Group)", "Tech & College Content Creator"]
 
-    def say_hi(self):
+  def say_hi(self):
         return "Always down to talk local LLMs, agent loops, or AI internships!"
 
-
+'''
 <br/>
 
 ## Featured AI Builds
