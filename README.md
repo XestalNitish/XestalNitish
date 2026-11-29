@@ -1,4 +1,15 @@
-<h1 align="center">Nitish Kumar</h1>
+<p align="center">
+  <img src="./assets/hero.png" width="100%" alt="Nitish Kumar, GenAI and Agentic AI Builder" />
+</p>
+
+<p align="center">
+  <a href="#about">👨‍💻 About</a> •
+  <a href="#projects">🚀 Projects</a> •
+  <a href="#deep-dive">🔬 Deep Dive</a> •
+  <a href="#stack">🛠️ Stack</a> •
+  <a href="#stats">📊 Stats</a> •
+  <a href="#connect">🤝 Connect</a>
+</p>
 
 <p align="center"><b>X-estal Nitish • GenAI &amp; Agentic AI Builder</b></p>
 
@@ -23,7 +34,18 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
+<a name="about"></a>
+
 ## 👨‍💻 About Me
+
+I'm a **BCA student (2024–2027)** from **Darbhanga, Bihar**, building **agentic AI systems** that plan, retrieve, write code, test it and fix it. A big part of my work runs on **local 4B models**, so there is no API bill.
+
+| | |
+|---|---|
+| 🔭 **Building now** | Unified Voice Assistant (FastAPI + WebSockets) connecting Coder, RAG & Research agents |
+| 🧠 **Focus** | Multi-agent pipelines, Hybrid RAG, offline LLMs, MCP tool servers |
+| 🎯 **Looking for** | AI / GenAI / Agentic AI / LLM-RAG internships |
+| 🎬 **Content** | Tech & college content on [YouTube](https://www.youtube.com/@Xestal.Nitish) and [Instagram](https://www.instagram.com/x_estal_nitish/) |
 
 ```python
 class NitishKumar:
@@ -55,13 +77,9 @@ class NitishKumar:
         return "Always down to talk local LLMs, agent loops, or AI internships!"
 ```
 
-## 🔁 How My Coding Agent Thinks
-
-<p align="center">
-  <img src="./assets/agent-pipeline.svg" width="100%" alt="Animated flow: plan, write, security check, sandbox run, debug, review" />
-</p>
-
 <img src="./assets/divider.svg" width="100%" alt="" />
+
+<a name="projects"></a>
 
 ## 🚀 Featured AI Builds
 
@@ -134,6 +152,105 @@ class NitishKumar:
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
+<a name="deep-dive"></a>
+
+## 🔬 Project Deep Dive
+
+Click any project to open or close it.
+
+<details open>
+<summary><b>🤖 Ultimate Coding Agent</b></summary>
+<br/>
+
+A 6-node stateful LangGraph pipeline that turns a task into a multi-file Python package, then checks, runs, debugs and reviews it.
+
+<p align="center">
+  <img src="./assets/agent-pipeline.svg" width="100%" alt="🤖 Ultimate Coding Agent animated workflow" />
+</p>
+
+| Capability | Details |
+|---|---|
+| **Planning & writing** | Plans the task and writes multi-file Python packages |
+| **Safety** | AST security checks, then execution in a timed sandbox |
+| **Self-healing** | Debugs its own failures, up to 3 retries |
+| **Models** | Dual local 4B GGUF models in Docker, $0 API cost on local CPU |
+| **Evaluation** | LangSmith: 91/96 passed (94.8%) |
+
+**Stack:** Python, LangGraph, LangSmith, llama.cpp, Docker, Streamlit
+
+**Links:** [📂 Source Code](https://github.com/XestalNitish/ultimate-coding-agent) • [🚀 Live Demo](https://ultimate-coding-agent-by-x-estal-nitish.streamlit.app/)
+
+</details>
+
+<details>
+<summary><b>📚 X-ESTAL Hybrid RAG Engine</b></summary>
+<br/>
+
+Multi-tenant document Q&A that combines keyword and meaning-based search, then reranks the results.
+
+<p align="center">
+  <img src="./assets/rag-pipeline.svg" width="100%" alt="📚 X-ESTAL Hybrid RAG Engine animated workflow" />
+</p>
+
+| Capability | Details |
+|---|---|
+| **Keyword search** | BM25 |
+| **Dense search** | ChromaDB vectors |
+| **Reranking** | Flashrank |
+| **Orchestration** | LangGraph routing |
+| **Offline mode** | llama.cpp support |
+
+**Stack:** Python, LangGraph, ChromaDB, BM25, Flashrank, llama.cpp
+
+**Links:** [📂 Source Code](https://github.com/XestalNitish/xestal-enterprise-rag-engine) • [🚀 Live Demo](https://xestal-enterprise-rag-engine-by-x-estal-nitish.streamlit.app/)
+
+</details>
+
+<details>
+<summary><b>🔎 DeepResearch Autonomous Agent</b></summary>
+<br/>
+
+An autonomous research pipeline that goes from a topic to a structured report.
+
+<p align="center">
+  <img src="./assets/research-pipeline.svg" width="100%" alt="🔎 DeepResearch Autonomous Agent animated workflow" />
+</p>
+
+| Capability | Details |
+|---|---|
+| **Sources** | Web and academic search |
+| **Quality** | Filters evidence before writing |
+| **Output** | Clean, structured Markdown reports |
+
+**Stack:** Python, LangGraph, Web Tools, Streamlit
+
+**Links:** [📂 Source Code](https://github.com/XestalNitish/xestal-research-agent) • [🚀 Live Demo](https://xestal-research-agent-by-x-estal-nitish.streamlit.app/)
+
+</details>
+
+<details>
+<summary><b>⚙️ Code Dev Agent</b></summary>
+<br/>
+
+The precursor system that evolved into the Ultimate Coding Agent.
+
+| Capability | Details |
+|---|---|
+| **Coding** | Autonomous code generation |
+| **Checks** | Static review with AST analysis |
+| **Execution** | Sandboxed runs |
+| **Debugging** | Iterative fixes |
+
+**Stack:** Python, LangGraph, AST Analysis, Streamlit
+
+**Links:** [📂 Source Code](https://github.com/XestalNitish/code-dev-agent) • [🚀 Live Demo](https://code-dev-agent-by-x-estal-nitish.streamlit.app/)
+
+</details>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<a name="stack"></a>
+
 ## 🛠️ Tech Stack &amp; Tools
 
 <p align="center">
@@ -156,6 +273,8 @@ class NitishKumar:
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
+<a name="stats"></a>
+
 ## 📊 GitHub Analytics &amp; Activity
 
 <p align="center">
@@ -177,6 +296,8 @@ class NitishKumar:
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
+<a name="connect"></a>
+
 ## 🤝 Let's Connect
 
 <p align="center">
@@ -190,3 +311,16 @@ class NitishKumar:
   <a href="https://www.youtube.com/@Xestal.Nitish"><img src="https://img.shields.io/badge/YouTube-@Xestal.Nitish-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="YouTube" /></a>
   <a href="mailto:nkumar22573@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hi-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
 </p>
+
+### 🔗 All Links
+
+| Platform | Link |
+|---|---|
+| 🌐 Portfolio | [xestal-nitish-portfolio.streamlit.app](https://xestal-nitish-portfolio.streamlit.app/) |
+| 💼 LinkedIn | [nitish-kumar-ai](https://www.linkedin.com/in/nitish-kumar-ai/) |
+| 🐙 GitHub | [XestalNitish](https://github.com/XestalNitish) |
+| ▶️ YouTube | [@Xestal.Nitish](https://www.youtube.com/@Xestal.Nitish) |
+| 📸 Instagram | [@x_estal_nitish](https://www.instagram.com/x_estal_nitish/) |
+| ✉️ Email | [nkumar22573@gmail.com](mailto:nkumar22573@gmail.com) |
+
+<p align="center"><b>⭐ If you like my work, star a repo. It really helps!</b></p>
